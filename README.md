@@ -1,4 +1,4 @@
-# branchdiff.nvim
+# reviewboard.nvim
 
 A fullscreen, unified Git diff for Neovim. Review the current branch and your saved local changes together, then jump from a diff line to the working file.
 
@@ -10,7 +10,7 @@ The comparison starts at the common ancestor of `HEAD` and the default branch. T
 
 ```lua
 {
-  "LaureanoOlocco/branchdiff.nvim",
+  "LaureanoOlocco/reviewboard.nvim",
   dependencies = { "folke/snacks.nvim", "nvim-lua/plenary.nvim" },
   cmd = "BranchReview",
   keys = {
